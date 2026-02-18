@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket IQ Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CricketVerse - Cricket IQ Arena</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="iq.html">Cricket IQ</a>
+        </nav>
+    </header>
+
+    <section class="quiz-section">
+        <h2>Test Your Cricket Knowledge!</h2>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <p id="question-number">Question 1 of 50</p>
+
+        <!-- Question -->
+        <div class="question" id="question">Loading question...</div>
+
+        <!-- Options -->
+        <div class="options">
+            <button class="option-btn" id="option1"></button>
+            <button class="option-btn" id="option2"></button>
+            <button class="option-btn" id="option3"></button>
+            <button class="option-btn" id="option4"></button>
+        </div>
+
+        <div id="result"></div>
+        <button id="next-btn">Next Question</button>
+    </section>
+
+    <!-- Score Card Popup -->
+    <div id="score-card" class="score-card">
+        <div class="score-content">
+            <h2>🏆 Quiz Completed!</h2>
+            <p id="final-score">Your Score: 0/50</p>
+            <p id="final-percent">Percentage: 0%</p>
+            <button id="play-again">Play Again</button>
+        </div>
+    </div>
+
+    <script src="iq.js"></script>
+</body>
+</html>
